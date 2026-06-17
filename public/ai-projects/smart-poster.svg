@@ -1,0 +1,17 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#06070B"/>
+  <radialGradient id="g" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(900 390) rotate(90) scale(360 520)">
+    <stop stop-color="#67E8F9" stop-opacity=".45"/>
+    <stop offset="1" stop-color="#67E8F9" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <rect x="610" y="122" width="380" height="650" rx="48" fill="#101827" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="2"/>
+  <rect x="662" y="194" width="276" height="410" rx="28" fill="#05070A"/>
+  <circle cx="800" cy="400" r="118" stroke="#67E8F9" stroke-opacity=".72" stroke-width="3"/>
+  <path d="M710 400H766L802 326L846 476L876 400H930" stroke="#E5E7EB" stroke-width="18"/>
+  <path d="M250 720H1350" stroke="#FFFFFF" stroke-opacity=".12"/>
+  <path d="M360 250L520 340" stroke="#67E8F9" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M1240 250L1080 340" stroke="#67E8F9" stroke-opacity=".45" stroke-width="2"/>
+  <text x="126" y="174" fill="#E5E7EB" fill-opacity=".78" font-family="Arial" font-size="44" font-weight="700">SMART POSTER</text>
+  <text x="126" y="236" fill="#A5F3FC" fill-opacity=".65" font-family="Arial" font-size="20">AI RETOUCH / LIGHTING / PRODUCT SCENE</text>
+</svg>

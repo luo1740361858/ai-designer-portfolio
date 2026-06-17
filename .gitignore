@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.npm-cache/
+
+*.log
+vite-dev*.log
+
+.env
+.env.*
+
+/*.pdf
+
+.DS_Store
+Thumbs.db

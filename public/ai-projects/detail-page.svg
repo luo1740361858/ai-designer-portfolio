@@ -1,0 +1,14 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#070A0F"/>
+  <rect x="86" y="86" width="1428" height="728" fill="#0C111B" stroke="#FFFFFF" stroke-opacity=".12"/>
+  <rect x="148" y="150" width="392" height="600" fill="#E5E7EB"/>
+  <rect x="604" y="150" width="360" height="174" fill="#111827"/>
+  <rect x="1016" y="150" width="360" height="174" fill="#67E8F9" fill-opacity=".75"/>
+  <rect x="604" y="386" width="772" height="58" fill="#E5E7EB" fill-opacity=".9"/>
+  <rect x="604" y="492" width="620" height="28" fill="#E5E7EB" fill-opacity=".28"/>
+  <rect x="604" y="558" width="710" height="28" fill="#E5E7EB" fill-opacity=".18"/>
+  <rect x="604" y="640" width="262" height="76" fill="#67E8F9"/>
+  <path d="M224 602C308 492 390 522 464 602V690H224V602Z" fill="#111827"/>
+  <circle cx="430" cy="270" r="78" fill="#67E8F9"/>
+  <text x="604" y="252" fill="#E5E7EB" font-family="Arial" font-size="44" font-weight="700">DETAIL PAGE</text>
+</svg>
